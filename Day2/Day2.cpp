@@ -76,8 +76,6 @@ Results checker(std::string filename){
     return {value1,value2};
 }
 
-
-
 int main(){
     Results rTest = checker("input_tst.txt");
     Results rTrial = checker("input.txt");
